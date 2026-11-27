@@ -1,0 +1,17 @@
+{
+  "name": "golden_01_simple_edit",
+  "description": "Add a helper function to math.rs",
+  "turns": [
+    {
+      "tool": "read_file",
+      "path": "src/math.rs"
+    },
+    {
+      "tool": "edit_file",
+      "path": "src/math.rs",
+      "old": "pub fn add",
+      "new": "pub fn mul(a: i32, b: i32) -> i32 { a * b }\n\npub fn add"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

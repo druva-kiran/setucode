@@ -1,0 +1,12 @@
+{
+  "name": "golden_08_subagent_explore",
+  "description": "Explore codebase structure",
+  "turns": [
+    {
+      "tool": "spawn_subagent",
+      "role": "explore",
+      "prompt": "Find all entry points"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

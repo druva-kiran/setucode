@@ -1,0 +1,19 @@
+---
+source: crates/setu-protocol/tests/wire_snapshots.rs
+expression: json
+---
+{
+  "event": "item_started",
+  "turn": "12345678-1234-5678-1234-567812345678",
+  "item": "abcdef01-abcd-ef01-abcd-ef01abcdef01",
+  "kind": {
+    "type": "tool_call",
+    "call_id": "call_12345",
+    "name": "read_file",
+    "args": {
+      "limit": 100,
+      "offset": 1,
+      "path": "src/lib.rs"
+    }
+  }
+}

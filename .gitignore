@@ -11,3 +11,6 @@ build/
 setucode.log
 *.log
 workspace/
+target/
+.setucode/
+.github/workflows/

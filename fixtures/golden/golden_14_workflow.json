@@ -1,0 +1,17 @@
+{
+  "name": "golden_14_workflow",
+  "description": "Synthetic workflow 14 covering edge cases and tool dispatch",
+  "turns": [
+    {
+      "tool": "read_file",
+      "path": "src/mod_14.rs"
+    },
+    {
+      "tool": "edit_file",
+      "path": "src/mod_14.rs",
+      "old": "// placeholder",
+      "new": "// implemented 14"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

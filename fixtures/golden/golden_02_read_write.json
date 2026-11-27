@@ -1,0 +1,16 @@
+{
+  "name": "golden_02_read_write",
+  "description": "Create a new config file and read it back",
+  "turns": [
+    {
+      "tool": "write_file",
+      "path": "config.json",
+      "content": "{\"key\": \"val\"}"
+    },
+    {
+      "tool": "read_file",
+      "path": "config.json"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

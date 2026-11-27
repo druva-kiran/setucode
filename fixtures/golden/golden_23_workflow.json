@@ -1,0 +1,17 @@
+{
+  "name": "golden_23_workflow",
+  "description": "Synthetic workflow 23 covering edge cases and tool dispatch",
+  "turns": [
+    {
+      "tool": "read_file",
+      "path": "src/mod_23.rs"
+    },
+    {
+      "tool": "edit_file",
+      "path": "src/mod_23.rs",
+      "old": "// placeholder",
+      "new": "// implemented 23"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

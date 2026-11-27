@@ -1,0 +1,17 @@
+{
+  "name": "golden_04_multi_hunk_edit",
+  "description": "Update multiple exports in index.ts",
+  "turns": [
+    {
+      "tool": "read_file",
+      "path": "src/index.ts"
+    },
+    {
+      "tool": "edit_file",
+      "path": "src/index.ts",
+      "old": "export { a };",
+      "new": "export { a, b };"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

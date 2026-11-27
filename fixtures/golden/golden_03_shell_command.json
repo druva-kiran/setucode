@@ -1,0 +1,11 @@
+{
+  "name": "golden_03_shell_command",
+  "description": "Run cargo test and inspect output",
+  "turns": [
+    {
+      "tool": "shell",
+      "command": "cargo test -- -q"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

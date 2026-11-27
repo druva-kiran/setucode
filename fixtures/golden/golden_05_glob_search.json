@@ -1,0 +1,11 @@
+{
+  "name": "golden_05_glob_search",
+  "description": "Find all rust files in crates",
+  "turns": [
+    {
+      "tool": "glob",
+      "pattern": "crates/**/*.rs"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "golden_07_plan_mode",
+  "description": "Create and execute refactoring plan",
+  "turns": [
+    {
+      "tool": "enter_plan_mode"
+    },
+    {
+      "tool": "update_plan",
+      "plan": "1. Add tests\n2. Refactor\n3. Verify"
+    },
+    {
+      "tool": "exit_plan_mode"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

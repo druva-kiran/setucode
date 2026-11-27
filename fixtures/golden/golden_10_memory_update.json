@@ -1,0 +1,12 @@
+{
+  "name": "golden_10_memory_update",
+  "description": "Store architectural note in MEMORY.md",
+  "turns": [
+    {
+      "tool": "write_memory",
+      "topic": "architecture",
+      "content": "Uses 5-crate workspace"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

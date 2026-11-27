@@ -1,0 +1,11 @@
+{
+  "name": "golden_06_grep_search",
+  "description": "Search for unsafe blocks",
+  "turns": [
+    {
+      "tool": "grep",
+      "pattern": "unsafe {"
+    }
+  ],
+  "expected_stop": "end_turn"
+}

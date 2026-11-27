@@ -1,0 +1,15 @@
+{
+  "name": "golden_09_shadowgit_rollback",
+  "description": "Test shadow git step rollback",
+  "turns": [
+    {
+      "tool": "shell",
+      "command": "echo bad > file.txt"
+    },
+    {
+      "action": "rewind",
+      "step": 1
+    }
+  ],
+  "expected_stop": "end_turn"
+}
